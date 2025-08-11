@@ -1,0 +1,15 @@
+// Paleta personalizada SOLO para colores principales
+$primary: #9a0300;    // Rojo principal
+$danger: #b71c1c;     // Rojo oscuro
+$dark: #222;          // Negro/gris oscuro
+$light: #fff;         // Blanco
+$secondary: #757575;  // Gris
+
+// Importa Bootstrap con tus colores
+//@import 'variables';
+@import 'bootstrap/scss/bootstrap';
+
+// Fuente predeterminada (opcional)
+body {
+    font-family: 'Nunito', sans-serif;
+}
